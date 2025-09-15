@@ -1,0 +1,3 @@
+Windows Terminal Notes:
+
+Toggle FullScreen: alt+enter

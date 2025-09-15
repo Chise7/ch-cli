@@ -1,0 +1,73 @@
+
+-- Normal --
+- <leader> = space
+- gg = first line
+- G = last line
+- 0 (zero) = start of line
+- $ = end of line
+- b = previous word
+- w = next word
+- ^u = half page up
+- ^d = half page down
+- ^b = full page up
+- ^f full page down
+- < = previous sentence
+- > = next sentence
+- } = next paragraph
+- { = previous paragraph
+- zf {move} = create fold
+- zo = open fold
+- zc = close fold
+- zr/zm  = reduce/increase fold level
+- % closing parenth, bracket, etc
+- yy = yank line
+- dd = delete line
+- p = paste
+- u = undo
+- ^r = redo
+- leader wq = Write + Quit (:wq)
+- ^s = save (:w)
+- >> = Shift Right
+- << = Shift Left
+- dw = delete word
+- di = delete word that youre inside of
+- dW = delete everything until whitespace on each side
+
+-- Enter Insert Mode -- 
+- i
+- a = after cursor
+- o = new line below + insert
+- O (oh) = new line above + insert
+- R = delete highlighted lines + insert
+- A = insert at end of line
+
+-- Visual Mode --
+- V = enter visual mode
+- y = yank
+- d = delete
+
+-- Neovim Windows -- 
+- leader sv = vertical split
+- leader sh = hortizonal split
+- ^w + {h,j,k,l} = move windows
+- ^wc = close window?
+
+-- Search --
+- / = search forward
+- n = go to next
+- p = go to previous
+- :<#> = go to number #
+- ? search backward
+- :s/*old*/*new*/g = Replace all [old] with [new]
+
+-- Plugins --
+fzf-lua:
+- <leader>ff = find files
+- <leader>fS = find in workspace
+
+harpoon:
+- <leader>h = toggle harpoon menu
+-- In harpoon menu, dd to remove from list
+- <leader>ha = add to harpoon list
+- <leader>'#' = jump to file '#'
+

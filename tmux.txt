@@ -1,0 +1,26 @@
+Tmux:
+- Leader = ctrl+a (ctrl = ^, leader denoted as <l>)
+<l> + <*>:
+- ? = Help
+- : = Open Prompt
+
+Windows:
+- 0-9 = Select Window
+- | = Split Window Vertial
+- _ = Split Window Horizontal
+- & = Kill Window
+- w = Choose Window from list
+- c = Create New Window
+- , = Rename Window
+- < = Window Menu (Move Windows)
+
+Panes:
+- x = kill pane
+- z = zoom current pane
+- o = next pane
+- ^o = rotate thru panes
+- {} = swap panes
+
+Sessions:
+- s = Choose Session from list
+
